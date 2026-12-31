@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>视频审查 · YouTweak</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header>
+			<div class="brand">
+				<svg viewBox="0 0 36 30" aria-hidden="true">
+					<rect y="2" width="36" height="26" rx="8" fill="#ff4160" />
+					<path fill="white" d="M14 9l11 6-11 6z" /></svg
+				>YouTweak
+			</div>
+			<h1>视频审查</h1>
+			<span class="locale">简体中文</span>
+			<div class="actions">
+				<span id="saved" role="status">仅保存在此浏览器</span> <button id="json">导出 JSON</button
+				><button id="csv">导出 CSV</button>
+			</div>
+		</header>
+		<main>
+			<aside>
+				<div class="summary">
+					<div class="line"><strong>审查进度</strong><b id="progress"></b></div>
+					<div class="track">
+						<div id="ok"></div>
+						<div id="bad"></div>
+					</div>
+					<div id="filters" role="group" aria-label="按审查结果筛选">
+						<button data-filter="all">全部</button><button data-filter="pending">待审</button
+						><button data-filter="pass">通过</button><button data-filter="reject">退回</button>
+					</div>
+					<input type="search" id="search" aria-label="搜索视频" placeholder="搜索功能或编号" />
+				</div>
+				<nav aria-label="视频列表"></nav>
+			</aside>
+			<article>
+				<div class="line">
+					<div class="labels"><span id="count"></span><span id="group"></span><span id="mode"></span></div>
+					<span id="verdict"></span>
+				</div>
+				<h2></h2>
+				<video aria-label="当前演示视频" muted controls playsinline loop preload="metadata"></video>
+				<p id="error" role="alert" hidden>视频加载失败，请检查本地文件位置后刷新。</p>
+				<div id="control">
+					<button id="prev">← 上一条</button>
+					<button id="replay" title="从头重播">重播</button>
+					<button id="clear">撤销判定</button>
+					<button id="reject"><b>×</b> 退回</button>
+					<button id="pass"><b>✓</b> 通过</button>
+					<button id="next">下一条 →</button>
+				</div>
+				<div id="note" hidden>
+					<label for="reason">退回理由</label
+					><textarea id="reason" rows="2" placeholder="例如 00:06 光标偏离开关，需重录"></textarea>
+					<div class="line"><small>输入时自动保存 · Ctrl + Enter 继续</small><button id="continue">下一条待审 →</button></div>
+				</div>
+				<div id="done" role="status" hidden></div>
+				<footer><code id="filename"></code><span>空格 播放 / 暂停　← → 切换　Y 通过　N 退回</span></footer>
+			</article>
+		</main>
+		<script src="catalog.js"></script>
+		<script src="app.js"></script>
+	</body>
+</html>
