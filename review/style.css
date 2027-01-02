@@ -89,7 +89,26 @@ h1 {
 	margin: 0 0 0 9px;
 	font-weight: 600;
 }
-.locale,
+#locales {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+#locales button {
+	padding: 6px 9px;
+	font-size: 13px;
+	background: transparent;
+	color: var(--muted);
+	border-color: transparent;
+}
+#locales button[aria-pressed="true"] {
+	background: #213955;
+	border-color: #44648b;
+	color: var(--blue);
+}
+#locales button:hover {
+	border-color: #44648b;
+}
 #verdict {
 	padding: 3px 9px;
 	border-radius: 6px;

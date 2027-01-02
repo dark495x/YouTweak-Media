@@ -3,7 +3,9 @@ const video = $("video");
 const reason = $("#reason");
 const labels = { pending: "待审", pass: "通过", reject: "退回" };
 const groups = { player: "播放器", translate: "翻译", other: "其他", insights: "洞察", general: "通用" };
-const prefix = "youtweak:review:v1:zh-CN:";
+const prefix = "youtweak:review:v1:";
+const languages = { "zh-CN": "中文", "en-US": "英语", "ja-JP": "日语" };
+const lists = new Map();
 const decisions = new Map();
 let current,
 	items,
@@ -35,7 +37,7 @@ function save(key, value) {
 }
 
 function review(item) {
-	return decisions.get(item.id) ?? { status: "pending", reason: "", updatedAt: null };
+	return decisions.get(item.key) ?? { status: "pending", reason: "", updatedAt: null };
 }
 
 function matches(item) {
@@ -44,6 +46,13 @@ function matches(item) {
 }
 
 function draw() {
+	for (const button of $("#locales").children) {
+		const locale = button.dataset.locale;
+		const list = lists.get(locale);
+		const reviewed = list.filter((item) => review(item).status !== "pending").length;
+		button.textContent = languages[locale] + " " + reviewed + "/" + list.length;
+		button.setAttribute("aria-pressed", String(locale === current.locale));
+	}
 	const counts = { all: items.length, pending: 0, pass: 0, reject: 0 };
 	for (const item of items) counts[review(item).status]++;
 	$("#progress").textContent = counts.pass + counts.reject + " / " + items.length;
@@ -109,12 +118,12 @@ function play() {
 function show(item) {
 	if (!item) return;
 	current = item;
-	save("cursor", item.id);
+	save(item.locale + ":cursor", item.id);
 	$("#count").textContent = String(item.index + 1).padStart(2, "0") + " / " + items.length;
 	$("#group").textContent = groups[item.group] ?? item.group;
 	$("#mode").textContent = item.panel ? (item.group === "insights" ? "实拍洞察" : "面板演示") : "YouTube 页面";
 	$("h2").textContent = item.title;
-	$("#filename").textContent = item.id + "/zh-CN.webm";
+	$("#filename").textContent = item.id + "/" + item.locale + ".webm";
 	reason.value = review(item).reason;
 	$("#error").hidden = true;
 	$("#pass").disabled = true;
@@ -126,7 +135,7 @@ function show(item) {
 
 function record(status, note = "") {
 	const entry = { status, reason: note, updatedAt: new Date().toISOString() };
-	decisions.set(current.id, entry);
+	decisions.set(current.key, entry);
 	save(current.key, JSON.stringify(entry));
 	draw();
 }
@@ -146,8 +155,8 @@ function exportResults(format) {
 	const rows = items.map((item) => ({
 		id: item.id,
 		title: item.title,
-		locale: "zh-CN",
-		file: item.id + "/zh-CN.webm",
+		locale: item.locale,
+		file: item.id + "/" + item.locale + ".webm",
 		version: item.version,
 		...review(item),
 	}));
@@ -178,28 +187,44 @@ function exportResults(format) {
 	}
 	const a = document.createElement("a");
 	a.href = URL.createObjectURL(new Blob([content], { type: mime }));
-	a.download = "YouTweak-review-zh-CN-" + now.replace(/[:.]/g, "-") + "." + format;
+	a.download = "YouTweak-review-" + current.locale + "-" + now.replace(/[:.]/g, "-") + "." + format;
 	a.click();
 	setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
 
+function selectLocale(locale) {
+	if (current?.locale === locale) return;
+	items = lists.get(locale);
+	filter = "all";
+	$("#search").value = "";
+	save("locale", locale);
+	const cursor = read(locale + ":cursor");
+	show(items.find((item) => item.id === cursor) ?? items.find((item) => review(item).status === "pending") ?? items[0]);
+}
+
 function start() {
-	items = window.reviewVideos.map((item) => ({
-		...item,
-		group: item.id.startsWith("widget-") ? "other" : item.id.split("-")[0],
-		key: item.id + ":" + item.version,
-	}));
 	const order = Object.keys(groups);
-	items.sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group) || a.id.localeCompare(b.id));
-	items.forEach((item, index) => {
-		item.index = index;
+	for (const item of window.reviewVideos) {
+		item.locale ??= "zh-CN";
+		item.group = item.id.startsWith("widget-") ? "other" : item.id.split("-")[0];
+		item.key = item.locale + ":" + item.id + ":" + item.version;
+		if (!lists.has(item.locale)) lists.set(item.locale, []);
+		lists.get(item.locale).push(item);
 		try {
 			const saved = JSON.parse(read(item.key));
-			if (saved && Object.hasOwn(labels, saved.status) && typeof saved.reason === "string") decisions.set(item.id, saved);
+			if (saved && Object.hasOwn(labels, saved.status) && typeof saved.reason === "string") decisions.set(item.key, saved);
 		} catch {
 			unavailable();
 		}
-	});
+	}
+	for (const [locale, list] of lists) {
+		list.sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group) || a.id.localeCompare(b.id));
+		list.forEach((item, index) => (item.index = index));
+		const button = document.createElement("button");
+		button.dataset.locale = locale;
+		button.onclick = () => selectLocale(locale);
+		$("#locales").append(button);
+	}
 	video.onloadedmetadata = () => {
 		$("#pass").disabled = false;
 	};
@@ -264,8 +289,8 @@ function start() {
 			$(action).click();
 		}
 	});
-	const cursor = read("cursor");
-	show(items.find((item) => item.id === cursor) ?? items.find((item) => review(item).status === "pending") ?? items[0]);
+	const last = read("locale");
+	selectLocale(lists.has(last) ? last : lists.has("en-US") ? "en-US" : lists.keys().next().value);
 }
 
 if (location.protocol === "file:") {
