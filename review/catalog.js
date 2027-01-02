@@ -8,12 +8,44 @@ window.reviewVideos = [
 		"locale": "zh-CN"
 	},
 	{
+		"id": "general-about-info",
+		"title": "查看当前版本，再展开历史更新记录",
+		"path": "../functions/general-about-info/en-US.webm",
+		"version": "98c2b6d8d70c5030",
+		"panel": true,
+		"locale": "en-US"
+	},
+	{
+		"id": "general-about-info",
+		"title": "查看当前版本，再展开历史更新记录",
+		"path": "../functions/general-about-info/ja-JP.webm",
+		"version": "137aded0a67e9c32",
+		"panel": true,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "general-config-export",
 		"title": "导出设置，复制配置作为备份",
 		"path": "../functions/general-config-export/zh-CN.webm",
 		"version": "bef4876f5c2dac5d",
 		"panel": true,
 		"locale": "zh-CN"
+	},
+	{
+		"id": "general-config-export",
+		"title": "导出设置，复制配置作为备份",
+		"path": "../functions/general-config-export/en-US.webm",
+		"version": "f5d46f160f7cbbad",
+		"panel": true,
+		"locale": "en-US"
+	},
+	{
+		"id": "general-config-export",
+		"title": "导出设置，复制配置作为备份",
+		"path": "../functions/general-config-export/ja-JP.webm",
+		"version": "cc3c9eed6beb2d11",
+		"panel": true,
+		"locale": "ja-JP"
 	},
 	{
 		"id": "general-language-switch",
@@ -24,12 +56,44 @@ window.reviewVideos = [
 		"locale": "zh-CN"
 	},
 	{
+		"id": "general-language-switch",
+		"title": "切换设置面板的显示语言",
+		"path": "../functions/general-language-switch/en-US.webm",
+		"version": "91485aa6d8211b1b",
+		"panel": true,
+		"locale": "en-US"
+	},
+	{
+		"id": "general-language-switch",
+		"title": "切换设置面板的显示语言",
+		"path": "../functions/general-language-switch/ja-JP.webm",
+		"version": "30fd52c9fd14b6ef",
+		"panel": true,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "general-telemetry-sharing",
 		"title": "先预览共享内容，再决定是否参与",
 		"path": "../functions/general-telemetry-sharing/zh-CN.webm",
 		"version": "39ab92fad687a3dd",
 		"panel": true,
 		"locale": "zh-CN"
+	},
+	{
+		"id": "general-telemetry-sharing",
+		"title": "先预览共享内容，再决定是否参与",
+		"path": "../functions/general-telemetry-sharing/en-US.webm",
+		"version": "8ac0b2504c3cbf42",
+		"panel": true,
+		"locale": "en-US"
+	},
+	{
+		"id": "general-telemetry-sharing",
+		"title": "先预览共享内容，再决定是否参与",
+		"path": "../functions/general-telemetry-sharing/ja-JP.webm",
+		"version": "ff08a64e86ebbee8",
+		"panel": true,
+		"locale": "ja-JP"
 	},
 	{
 		"id": "insights-audio-formats-view",
@@ -112,12 +176,44 @@ window.reviewVideos = [
 		"locale": "zh-CN"
 	},
 	{
+		"id": "insights-language-versions-query",
+		"title": "对比不同语言版本的封面、标题和简介",
+		"path": "../functions/insights-language-versions-query/en-US.webm",
+		"version": "2ba87df4567874b4",
+		"panel": true,
+		"locale": "en-US"
+	},
+	{
+		"id": "insights-language-versions-query",
+		"title": "对比不同语言版本的封面、标题和简介",
+		"path": "../functions/insights-language-versions-query/ja-JP.webm",
+		"version": "f18806c1bc2ca1e4",
+		"panel": true,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "insights-lyrics-export",
 		"title": "在 YouTube Music 播放页切换双语歌词，复制原文和译文",
 		"path": "../functions/insights-lyrics-export/zh-CN.webm",
 		"version": "35ae98a46c741f8e",
 		"panel": true,
 		"locale": "zh-CN"
+	},
+	{
+		"id": "insights-lyrics-export",
+		"title": "在 YouTube Music 播放页切换双语歌词，复制原文和译文",
+		"path": "../functions/insights-lyrics-export/en-US.webm",
+		"version": "87849590321eb456",
+		"panel": true,
+		"locale": "en-US"
+	},
+	{
+		"id": "insights-lyrics-export",
+		"title": "在 YouTube Music 播放页切换双语歌词，复制原文和译文",
+		"path": "../functions/insights-lyrics-export/ja-JP.webm",
+		"version": "09d0cab281e96910",
+		"panel": true,
+		"locale": "ja-JP"
 	},
 	{
 		"id": "insights-raw-view",
@@ -416,12 +512,44 @@ window.reviewVideos = [
 		"locale": "zh-CN"
 	},
 	{
+		"id": "other-custom-css-inject",
+		"title": "开启自定义 CSS，让视频标题换个颜色",
+		"path": "../functions/other-custom-css-inject/en-US.webm",
+		"version": "864f3d65dbd4aa24",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "other-custom-css-inject",
+		"title": "开启自定义 CSS，让视频标题换个颜色",
+		"path": "../functions/other-custom-css-inject/ja-JP.webm",
+		"version": "4c1fe9d5be6419ca",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "other-experiments-flags",
 		"title": "对比当前页面和匿名访客的灰度开关",
 		"path": "../functions/other-experiments-flags/zh-CN.webm",
 		"version": "b19247d724d2e7a6",
 		"panel": true,
 		"locale": "zh-CN"
+	},
+	{
+		"id": "other-experiments-flags",
+		"title": "对比当前页面和匿名访客的灰度开关",
+		"path": "../functions/other-experiments-flags/en-US.webm",
+		"version": "2a177ea0d1b5fdf7",
+		"panel": true,
+		"locale": "en-US"
+	},
+	{
+		"id": "other-experiments-flags",
+		"title": "对比当前页面和匿名访客的灰度开关",
+		"path": "../functions/other-experiments-flags/ja-JP.webm",
+		"version": "5d4f1b0fdf2b8915",
+		"panel": true,
+		"locale": "ja-JP"
 	},
 	{
 		"id": "other-filter-rules",
@@ -454,6 +582,22 @@ window.reviewVideos = [
 		"version": "b7026a77b400e0c6",
 		"panel": false,
 		"locale": "zh-CN"
+	},
+	{
+		"id": "other-force-desktop",
+		"title": "用移动版链接打开 YouTube，自动跳转到桌面版",
+		"path": "../functions/other-force-desktop/en-US.webm",
+		"version": "c747d59022804d5d",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "other-force-desktop",
+		"title": "用移动版链接打开 YouTube，自动跳转到桌面版",
+		"path": "../functions/other-force-desktop/ja-JP.webm",
+		"version": "a795858fa5cae46b",
+		"panel": false,
+		"locale": "ja-JP"
 	},
 	{
 		"id": "other-home-video-per-row",
@@ -656,6 +800,22 @@ window.reviewVideos = [
 		"locale": "zh-CN"
 	},
 	{
+		"id": "player-button-display-native",
+		"title": "点击影院模式按钮，将它设为隐藏",
+		"path": "../functions/player-button-display-native/en-US.webm",
+		"version": "45963fd70b5d1936",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "player-button-display-native",
+		"title": "点击影院模式按钮，将它设为隐藏",
+		"path": "../functions/player-button-display-native/ja-JP.webm",
+		"version": "1b87bcd28129a31e",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "player-function-buttons-below",
 		"title": "将按钮移到播放器下方",
 		"path": "../functions/player-function-buttons-below/zh-CN.webm",
@@ -856,6 +1016,22 @@ window.reviewVideos = [
 		"locale": "zh-CN"
 	},
 	{
+		"id": "player-quality-auto-switch",
+		"title": "开启自动切换画质，优先播放 1080p",
+		"path": "../functions/player-quality-auto-switch/en-US.webm",
+		"version": "01123ea70be8982c",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "player-quality-auto-switch",
+		"title": "开启自动切换画质，优先播放 1080p",
+		"path": "../functions/player-quality-auto-switch/ja-JP.webm",
+		"version": "0374dde1e394386c",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "player-speed-button-show",
 		"title": "在 YouTube 显示倍速按钮",
 		"path": "../functions/player-speed-button-show/zh-CN.webm",
@@ -910,6 +1086,22 @@ window.reviewVideos = [
 		"version": "6934cdaa1505f3c9",
 		"panel": false,
 		"locale": "zh-CN"
+	},
+	{
+		"id": "player-subtitle-save-status",
+		"title": "记住字幕开关，换个视频也自动开启字幕",
+		"path": "../functions/player-subtitle-save-status/en-US.webm",
+		"version": "6486ff34571a1634",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "player-subtitle-save-status",
+		"title": "记住字幕开关，换个视频也自动开启字幕",
+		"path": "../functions/player-subtitle-save-status/ja-JP.webm",
+		"version": "b4f8cd963c1a4cbf",
+		"panel": false,
+		"locale": "ja-JP"
 	},
 	{
 		"id": "player-ui-ending-overlay",
@@ -1040,6 +1232,22 @@ window.reviewVideos = [
 		"locale": "zh-CN"
 	},
 	{
+		"id": "subtitle-primary-style",
+		"title": "选择字幕预设，再调整字号、颜色、背景和描边",
+		"path": "../functions/subtitle-primary-style/en-US.webm",
+		"version": "73ee90891353f8a4",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "subtitle-primary-style",
+		"title": "选择字幕预设，再调整字号、颜色、背景和描边",
+		"path": "../functions/subtitle-primary-style/ja-JP.webm",
+		"version": "e769a0ce7b470ac4",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "translate-comment-content",
 		"title": "自动翻译评论，目标语言设为日语",
 		"path": "../functions/translate-comment-content/zh-CN.webm",
@@ -1144,12 +1352,44 @@ window.reviewVideos = [
 		"locale": "zh-CN"
 	},
 	{
+		"id": "translate-settings-target-language",
+		"title": "已开启标题翻译，将翻译目标切换为日语",
+		"path": "../functions/translate-settings-target-language/en-US.webm",
+		"version": "ed4850b759744edd",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "translate-settings-target-language",
+		"title": "已开启标题翻译，将翻译目标切换为日语",
+		"path": "../functions/translate-settings-target-language/ja-JP.webm",
+		"version": "d6ef0081cf224ffb",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "translate-subtitle-enable",
 		"title": "开启字幕翻译，同时显示英语原文和日语译文",
 		"path": "../functions/translate-subtitle-enable/zh-CN.webm",
 		"version": "ba68c84135113299",
 		"panel": false,
 		"locale": "zh-CN"
+	},
+	{
+		"id": "translate-subtitle-enable",
+		"title": "开启字幕翻译，同时显示英语原文和日语译文",
+		"path": "../functions/translate-subtitle-enable/en-US.webm",
+		"version": "8f21c3fedec3d86e",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "translate-subtitle-enable",
+		"title": "开启字幕翻译，同时显示英语原文和日语译文",
+		"path": "../functions/translate-subtitle-enable/ja-JP.webm",
+		"version": "52fe5ed2dffbb197",
+		"panel": false,
+		"locale": "ja-JP"
 	},
 	{
 		"id": "translate-watch-video-description",
