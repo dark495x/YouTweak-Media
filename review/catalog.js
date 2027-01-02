@@ -336,6 +336,54 @@ window.reviewVideos = [
 		"locale": "ja-JP"
 	},
 	{
+		"id": "other-anti-ad-ask-youtube",
+		"title": "隐藏搜索框和视频下方的 Ask YouTube 入口",
+		"path": "../functions/other-anti-ad-ask-youtube/zh-CN.webm",
+		"version": "b3cd2542dd7fabc1",
+		"panel": false,
+		"locale": "zh-CN"
+	},
+	{
+		"id": "other-anti-ad-ask-youtube",
+		"title": "隐藏搜索框和视频下方的 Ask YouTube 入口",
+		"path": "../functions/other-anti-ad-ask-youtube/en-US.webm",
+		"version": "984b3a6838b81564",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "other-anti-ad-ask-youtube",
+		"title": "隐藏搜索框和视频下方的 Ask YouTube 入口",
+		"path": "../functions/other-anti-ad-ask-youtube/ja-JP.webm",
+		"version": "9035f247512032bf",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
+		"id": "other-anti-ad-crisis-panel",
+		"title": "隐藏视频下方的「You're not alone」求助卡片",
+		"path": "../functions/other-anti-ad-crisis-panel/zh-CN.webm",
+		"version": "493d746e94d4ae7a",
+		"panel": false,
+		"locale": "zh-CN"
+	},
+	{
+		"id": "other-anti-ad-crisis-panel",
+		"title": "隐藏视频下方的「You're not alone」求助卡片",
+		"path": "../functions/other-anti-ad-crisis-panel/en-US.webm",
+		"version": "f1fd80ba90623aaa",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "other-anti-ad-crisis-panel",
+		"title": "隐藏视频下方的「You're not alone」求助卡片",
+		"path": "../functions/other-anti-ad-crisis-panel/ja-JP.webm",
+		"version": "f275c34a38c50d0b",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
 		"id": "other-anti-ad-image",
 		"title": "隐藏首页图文广告",
 		"path": "../functions/other-anti-ad-image/zh-CN.webm",
@@ -452,6 +500,30 @@ window.reviewVideos = [
 		"title": "将标志换成 Premium 样式",
 		"path": "../functions/other-appearance-premium-logo/ja-JP.webm",
 		"version": "bc4f83f2a029afc9",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
+		"id": "other-auto-skip-warning",
+		"title": "自动确认可跳过的视频警告",
+		"path": "../functions/other-auto-skip-warning/zh-CN.webm",
+		"version": "d65657a96d8e6f30",
+		"panel": false,
+		"locale": "zh-CN"
+	},
+	{
+		"id": "other-auto-skip-warning",
+		"title": "自动确认可跳过的视频警告",
+		"path": "../functions/other-auto-skip-warning/en-US.webm",
+		"version": "7bc0afbd5d281981",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "other-auto-skip-warning",
+		"title": "自动确认可跳过的视频警告",
+		"path": "../functions/other-auto-skip-warning/ja-JP.webm",
+		"version": "424f339a8161eb20",
 		"panel": false,
 		"locale": "ja-JP"
 	},
@@ -620,6 +692,30 @@ window.reviewVideos = [
 		"title": "调整首页每行视频数量",
 		"path": "../functions/other-home-video-per-row/ja-JP.webm",
 		"version": "7bcae5bc0ab91b89",
+		"panel": false,
+		"locale": "ja-JP"
+	},
+	{
+		"id": "other-multi-save",
+		"title": "只打开一次保存面板，连续选择多个播放列表",
+		"path": "../functions/other-multi-save/zh-CN.webm",
+		"version": "e5fdc0d0755b0f61",
+		"panel": false,
+		"locale": "zh-CN"
+	},
+	{
+		"id": "other-multi-save",
+		"title": "只打开一次保存面板，连续选择多个播放列表",
+		"path": "../functions/other-multi-save/en-US.webm",
+		"version": "c87279a7d805606a",
+		"panel": false,
+		"locale": "en-US"
+	},
+	{
+		"id": "other-multi-save",
+		"title": "只打开一次保存面板，连续选择多个播放列表",
+		"path": "../functions/other-multi-save/ja-JP.webm",
+		"version": "2daf422dd0d474a1",
 		"panel": false,
 		"locale": "ja-JP"
 	},
